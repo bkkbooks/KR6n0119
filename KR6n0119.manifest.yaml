@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR6n0119/v1
+canonical_location: https://kanripo.org/bkk/KR6n0119/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 掌中論
+  identifiers:
+    alt_id:
+    - T31n1621
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1621.xml
+    old_id: T31n1621
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0119_000.yaml, hash: 'sha256:f82926afaffd6f0da650a2721433342d9a17ca7c793bb739cd97a32c96eecaac'}
+  - {seq: 1, filename: KR6n0119_001.yaml, hash: 'sha256:dfe773f3ce7d837eb789324160f105185ef03d69417202c41a3f8b7de6fd42dc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0119_000.markers.yaml, hash: 'sha256:197836ce8e90c9dd6e0a0ee4d69892957f50e10dc2d572ba1e0b77a1551c97af'}
+  - {seq: 1, role: markers, filename: assets/KR6n0119_001.markers.yaml, hash: 'sha256:4ca1411e6be23bb2982f4f3bcae1814ce28cd748b0732d56718b161cf82eec28'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0119_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 907
+  label: 掌中論一卷
+  type: juan
+  level: 1
+hash: sha256:60234d7411ba4d2adc779d1390c7ded13dc62f4f2524ab2d97bae921d7cb4fbb

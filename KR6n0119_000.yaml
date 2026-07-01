@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0119/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 掌中論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1621.xml
+    old_id: T31n1621
+hash: sha256:f82926afaffd6f0da650a2721433342d9a17ca7c793bb739cd97a32c96eecaac
