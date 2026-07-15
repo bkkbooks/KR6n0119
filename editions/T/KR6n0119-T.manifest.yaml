@@ -25,7 +25,13 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR6n0119_000-T.markers.yaml, hash: 'sha256:74bd1178a8656f16d9071e4ae21e4c11cd9442904060603cb11b6765f530d1e7'}
   - {seq: 1, role: markers, filename: assets/KR6n0119_001-T.markers.yaml, hash: 'sha256:0bf3492336e9f8075284c21c0958013b1e7144ba2f01fe1eb34e05b90d3aad7a'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR6n0119_T_001-juan-start, span: [body, 0, 907]}
+- ref:
+    seq: 1
+    marker_id: KR6n0119_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 907
   label: 掌中論一卷
   type: juan
   level: 1
